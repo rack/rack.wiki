@@ -11,3 +11,4 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 * "Rack::RespondTo":http://github.com/mynyml/rack-respond_to
 * "Rack::SupportedMediaTypes":http://github.com/mynyml/rack-supported-media-types
 * "Rack::AcceptMediaTypes":http://github.com/mynyml/rack-accept-media-types
+* "Rack::Honeypot":http://github.com/sunlightlabs/rack-honeypot
