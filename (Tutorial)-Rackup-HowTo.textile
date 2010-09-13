@@ -64,8 +64,8 @@ h2. Automatic Middleware
 
 @rackup@ will automatically use some middleware, depending on the environment you select, the @-E@ switch, with @development@ being the default:
 
-* @development@: CommonLogger, ShowExceptions, Lint
-* @deployment@: CommonLogger
-* @none@: none
+- @development@: CommonLogger, ShowExceptions, Lint
+- @deployment@: CommonLogger
+- @none@: none
 
 CommonLogger isn't used with the CGI server, because it writes to @stderr@, which doesn't interact so well with CGI.
