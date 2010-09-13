@@ -17,3 +17,4 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 * "Rack::Embed":http://github.com/minad/rack-embed
 * "Warden":http://github.com/hassox/warden
 * "Rack::StaticFallback":http://github.com/dolzenko/rack-static_fallback
+* "Rack::Throttle":http://github.com/datagraph/rack-throttle
