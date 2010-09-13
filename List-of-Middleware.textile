@@ -13,3 +13,4 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 * "Rack::AcceptMediaTypes":http://github.com/mynyml/rack-accept-media-types
 * "Rack::Honeypot":http://github.com/sunlightlabs/rack-honeypot
 * "Rack::GoogleAnalytics":http://github.com/ambethia/rack-google_analytics/tree/master
+* "Rack::ChromeFrame":http://github.com/sunlightlabs/rack-chromeframe
