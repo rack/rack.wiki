@@ -1,6 +1,3 @@
-Rack is an implementation of a specification for modular Ruby web server interfaces for building applications.
-
-Check out these:
-* [[Tutorials]]
-* [[Presentations]]
-* [[List of Middleware]]
+This is a forked repository. Have a look at
+        "chneukirchen's rack wiki":/chneukirchen/rack/wikis
+        for more information.
