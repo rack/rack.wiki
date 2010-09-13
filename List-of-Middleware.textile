@@ -18,3 +18,4 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 * "Warden":http://github.com/hassox/warden
 * "Rack::StaticFallback":http://github.com/dolzenko/rack-static_fallback
 * "Rack::Throttle":http://github.com/datagraph/rack-throttle
+* "SimpleRouter":http://github.com/mynyml/simple_router
