@@ -1,6 +1,6 @@
 Please add your presentations/slides/videos about Rack here.
 
-* "Introducing Rack":http://chneukirchen.org/talks/#introducingrack by Christian Neukirchen at EuRuKo 2007.
+* "Introducing Rack":http://chneukirchen.org/talks/#introducingrack, by Christian Neukirchen at EuRuKo 2007.
 * "rack: rolling your own, tiny like, web thingoes":http://yeahnah.org/files/rack-presentation-oct-07.pdf, slides by Ryan Allen (October 2007).
 * "8 Minutes on Rack":http://rubymanor.org/videos/rack/ (MOV), by Dan Webb at RubyManor 2008.
 * "Rack":http://atlrug.org/mtodd/posts/91-Rack (MOV), by Matt Todd at ATLRUG (January 2009).
