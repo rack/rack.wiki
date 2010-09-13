@@ -2,3 +2,4 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 
 * "JSON-P":http://github.com/rack/rack-contrib/tree/master/lib/rack/contrib/jsonp.rb
 * "Rack::Cache":http://github.com/rtomayko/rack-cache/tree/master
+* "Rack::ESI":http://github.com/Qerub/rack-esi/tree/master
