@@ -16,3 +16,4 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 * "Rack::ChromeFrame":http://github.com/sunlightlabs/rack-chromeframe
 * "Rack::Embed":http://github.com/minad/rack-embed
 * "Warden":http://github.com/hassox/warden
+* "Rack::StaticFallback":http://github.com/dolzenko/rack-static_fallback
