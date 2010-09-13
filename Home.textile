@@ -1,1 +1,6 @@
-We have [[Presentations]] and [[Tutorials]] here.
+Rack is an implementation of a specification for modular Ruby web server interfaces for building applications.
+
+Check out these:
+* [[Tutorials]]
+* [[Presentations]]
+* [[List of Middleware]]
