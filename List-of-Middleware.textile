@@ -6,3 +6,4 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 * "CloudKit":http://getcloudkit.com includes OpenIDFilter, OAuthFilter, and RESTful JSON storage
 * "Rack::Config":http://github.com/jcrosby/rack-config/tree/master
 * "Rack::OpenID":http://github.com/josh/rack-openid/tree/master
+* "Rack::Debug":http://github.com/ddollar/rack-debug
