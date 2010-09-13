@@ -2,22 +2,3 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 
 * "JSON-P":http://github.com/rack/rack-contrib/tree/master/lib/rack/contrib/jsonp.rb
 * "Rack::Cache":http://github.com/rtomayko/rack-cache/tree/master
-* "Rack::ESI":http://github.com/Qerub/rack-esi/tree/master
-* "CloudKit":http://getcloudkit.com includes OpenIDFilter, OAuthFilter, and RESTful JSON storage
-* "Rack::Config":http://github.com/jcrosby/rack-config/tree/master
-* "Rack::OpenID":http://github.com/josh/rack-openid/tree/master
-* "Rack::Debug":http://github.com/ddollar/rack-debug
-* "Rack::AbstractFormat":http://github.com/mynyml/rack-abstract-format
-* "Rack::RespondTo":http://github.com/mynyml/rack-respond_to
-* "Rack::SupportedMediaTypes":http://github.com/mynyml/rack-supported-media-types
-* "Rack::AcceptMediaTypes":http://github.com/mynyml/rack-accept-media-types
-* "Rack::Honeypot":http://github.com/sunlightlabs/rack-honeypot
-* "Rack::GoogleAnalytics":http://github.com/ambethia/rack-google_analytics/tree/master
-* "Rack::ChromeFrame":http://github.com/sunlightlabs/rack-chromeframe
-* "Rack::Embed":http://github.com/minad/rack-embed
-* "Warden":http://github.com/hassox/warden
-* "Rack::StaticFallback":http://github.com/dolzenko/rack-static_fallback
-* "Rack::Throttle":http://github.com/datagraph/rack-throttle
-* "Rack::LinkedData":http://github.com/datagraph/rack-linkeddata
-* "SimpleRouter":http://github.com/mynyml/simple_router
-* "Rackamole":http://www.rackamole.com/
