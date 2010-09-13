@@ -7,3 +7,4 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 * "Rack::Config":http://github.com/jcrosby/rack-config/tree/master
 * "Rack::OpenID":http://github.com/josh/rack-openid/tree/master
 * "Rack::Debug":http://github.com/ddollar/rack-debug
+* "Rack::AbstractFormat":http://github.com/mynyml/rack-abstract-format
