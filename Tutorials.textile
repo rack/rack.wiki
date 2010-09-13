@@ -1,0 +1,3 @@
+"Rack Middleware Basics and JSON Response":http://vision-media.ca/resources/ruby/ruby-rack-middleware-tutorial
+
+"Minifying JavaScript":http://www.decodeuri.com/2008/10/15/creating-a-rack-middleware-for-minifying-your-javascript-files/
