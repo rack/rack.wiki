@@ -5,6 +5,6 @@ Please add your presentations/slides/videos about Rack here.
 * "8 Minutes on Rack":http://rubymanor.org/videos/rack/ (MOV), by Dan Webb at RubyManor 2008.
 * "Rack":http://atlrug.org/mtodd/posts/91-Rack (MOV), by Matt Todd at ATLRUG (January 2009).
 * "Rack Middleware":http://railscasts.com/episodes/151-rack-middleware (MOV) at Railscasts (March 2009).
-* "In a World of Middleware, Who Needs Monolithic Applications?":http://mwrc2009.confreaks.com/13-mar-2009-11-05-in-a-world-of-middleware-who-needs-monolithic-applications-jon-crosby.html, by Jon Crosby at MountainWest RubyConf 2009.
+* "In a World of Middleware, Who Needs Monolithic Applications?":http://confreaks.net/videos/49-mwrc2009-in-a-world-of-middleware-who-needs-monolithic-applications, by Jon Crosby at MountainWest RubyConf 2009.
 * "Was ist Rack?":http://chneukirchen.org/talks/#wasistrack, German talk by Christian Neukirchen at Munich on Rails (April 2009).
 * "Off The Rails":http://https://github.com/alexch/Off-The-Rails Talk and notes with sample code by Alex Chaffee (December 2010).
