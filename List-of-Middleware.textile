@@ -23,3 +23,5 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 * "Rack::LinkedData":http://github.com/datagraph/rack-linkeddata
 * "SimpleRouter":http://github.com/mynyml/simple_router
 * "Rackamole":http://www.rackamole.com/ - Observe your web applications in the wild!
+
+see also http://coderack.org/middlewares
