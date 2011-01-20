@@ -15,7 +15,7 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 * "Rack::Honeypot":http://github.com/sunlightlabs/rack-honeypot
 * "Rack::GoogleAnalytics":http://github.com/ambethia/rack-google_analytics/tree/master
 * "Rack::ChromeFrame":http://github.com/sunlightlabs/rack-chromeframe
-* "Rack::Embed":http://github.com/minad/rack-embed
+* "Rack::Embed":http://github.com/minad/rack-embed embeds small images via the data-url (base64) if the browser supports it. This reduces http traffic.
 * "Warden":http://github.com/hassox/warden
 * "Rack::StaticFallback":http://github.com/dolzenko/rack-static_fallback
 * "Rack::Throttle":http://github.com/datagraph/rack-throttle
