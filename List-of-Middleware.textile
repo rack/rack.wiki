@@ -8,9 +8,10 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 * "Rack::OpenID":http://github.com/josh/rack-openid/tree/master
 * "Rack::Debug":http://github.com/ddollar/rack-debug
 * "Rack::AbstractFormat":http://github.com/mynyml/rack-abstract-format
-* "Rack::RespondTo":http://github.com/mynyml/rack-respond_to
-* "Rack::SupportedMediaTypes":http://github.com/mynyml/rack-supported-media-types
-* "Rack::AcceptMediaTypes":http://github.com/mynyml/rack-accept-media-types
+* "Rack::RespondTo":http://github.com/mynyml/rack-respond_to allows triggering different actions based on requested media type.
+* "Rack::SupportedMediaTypes":http://github.com/mynyml/rack-supported-media-types specify an app's supported media types.
+
+* "Rack::AcceptMediaTypes":http://github.com/mynyml/rack-accept-media-types determine the request's prefered media type.
 * "Rack::MultipartRelated":http://github.com/lucasfais/rack-multipart_related parses multipart/related requests and rebuild a simple/merged parameters hash.
 * "Rack::Honeypot":http://github.com/sunlightlabs/rack-honeypot acts as a spam trap.
 * "Rack::GoogleAnalytics":http://github.com/ambethia/rack-google_analytics/tree/master embeds Google Analytics tracking code. 
