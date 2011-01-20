@@ -18,8 +18,8 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 * "Rack::ChromeFrame":http://github.com/sunlightlabs/rack-chromeframe brings HTML5 and other open web technologies to Internet Explorer.
 * "Rack::Embed":http://github.com/minad/rack-embed embeds small images via the data-url (base64) if the browser supports it. This reduces http traffic.
 * "Warden":http://github.com/hassox/warden
-* "Rack::StaticFallback":http://github.com/dolzenko/rack-static_fallback
-* "Rack::Throttle":http://github.com/datagraph/rack-throttle
+* "Rack::StaticFallback":http://github.com/dolzenko/rack-static_fallback bounces or redirects requests to missing static files.
+* "Rack::Throttle":http://github.com/datagraph/rack-throttle provides logic for rate-limiting incoming HTTP requests to Rack applications.
 * "Rack::LinkedData":http://github.com/datagraph/rack-linkeddata
 * "SimpleRouter":http://github.com/mynyml/simple_router
 * "Rackamole":http://www.rackamole.com/ - Observe your web applications in the wild!
