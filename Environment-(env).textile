@@ -1,3 +1,5 @@
+Note that the items that start with 'HTTP_' are the HTTP request headers. So the HTTP 'Cache-Control' header shows up as 'HTTP_CACHE_CONTROL'.
+
 <pre>
   {
     "HTTP_CACHE_CONTROL"=>"max-age=0",
