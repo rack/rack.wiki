@@ -10,7 +10,6 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 * "Rack::AbstractFormat":http://github.com/mynyml/rack-abstract-format
 * "Rack::RespondTo":http://github.com/mynyml/rack-respond_to allows triggering different actions based on requested media type.
 * "Rack::SupportedMediaTypes":http://github.com/mynyml/rack-supported-media-types specify an app's supported media types.
-
 * "Rack::AcceptMediaTypes":http://github.com/mynyml/rack-accept-media-types determine the request's prefered media type.
 * "Rack::MultipartRelated":http://github.com/lucasfais/rack-multipart_related parses multipart/related requests and rebuild a simple/merged parameters hash.
 * "Rack::Honeypot":http://github.com/sunlightlabs/rack-honeypot acts as a spam trap.
