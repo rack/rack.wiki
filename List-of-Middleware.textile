@@ -17,7 +17,7 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 * "Rack::GoogleAnalytics":http://github.com/ambethia/rack-google_analytics/tree/master embeds Google Analytics tracking code. 
 * "Rack::ChromeFrame":http://github.com/sunlightlabs/rack-chromeframe brings HTML5 and other open web technologies to Internet Explorer.
 * "Rack::Embed":http://github.com/minad/rack-embed embeds small images via the data-url (base64) if the browser supports it. This reduces http traffic.
-* "Warden":http://github.com/hassox/warden
+* "Warden":http://github.com/hassox/warden General Rack Authentication Framework
 * "Rack::StaticFallback":http://github.com/dolzenko/rack-static_fallback bounces or redirects requests to missing static files.
 * "Rack::Throttle":http://github.com/datagraph/rack-throttle provides logic for rate-limiting incoming HTTP requests to Rack applications.
 * "Rack::LinkedData":http://github.com/datagraph/rack-linkeddata
