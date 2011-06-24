@@ -11,7 +11,7 @@ Please add your presentations/slides/videos about Rack here.
 * "Was ist Rack?":http://chneukirchen.org/talks/#wasistrack, German talk by Christian Neukirchen at Munich on Rails (April 2009).
 * "Off The Rails":https://github.com/alexch/Off-The-Rails Talk and notes with sample code by Alex Chaffee (December 2010).
 
-* "Rack in Chinese":http://dl.iteye.com/topics/download/a90b29e3-53dd-37fa-b2b3-f16b6bfee18b
+* "Rack in Chinese":http://dl.iteye.com/topics/download/a90b29e3-53dd-37fa-b2b3-f16b6bfee18b ***VERY VERY GOOOOOOOOD!!**
 * "ruby-on-rack-1-hello-rack":http://m.onkey.org/ruby-on-rack-1-hello-rack
 * "ruby-on-rack-2-the-builder":http://m.onkey.org/ruby-on-rack-2-the-builder
 * "wsgi":http://blog.ez2learn.com/2010/01/27/introduction-to-wsgi/
