@@ -1,2 +1,2 @@
-* "Minifying JavaScript":http://www.decodeuri.com/2008/10/15/creating-a-rack-middleware-for-minifying-your-javascript-files/
+* "Minifying JavaScript":http://lucianopanaro.com/2008/10/15/creating-a-rack-middleware-for-minifying-your-javascript-files.html
 * [[@rackup@ How-To|(Tutorial) Rackup HowTo]]
