@@ -1,5 +1,5 @@
 * "ruby-on-rack-1-hello-rack":http://m.onkey.org/ruby-on-rack-1-hello-rack
 * "ruby-on-rack-2-the-builder":http://m.onkey.org/ruby-on-rack-2-the-builder
-* "Understanding Rack Builder":http://blog.ixti.ru/development/ruby/2011/09/03/understanding-rack/
+* "Understanding Rack Builder":http://blog.ixti.ru/development/ruby/2011/09/03/understanding-rack-builder/
 * "Minifying JavaScript":http://lucianopanaro.com/2008/10/15/creating-a-rack-middleware-for-minifying-your-javascript-files.html
 * [[@rackup@ How-To|(Tutorial) Rackup HowTo]]
