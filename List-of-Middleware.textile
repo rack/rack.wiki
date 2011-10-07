@@ -25,5 +25,6 @@ Numerous [[Middleware]] exist in the Rack library itself, as well as the officia
 * "Cylon":https://github.com/dmathieu/cylon Disallows application indexation by search engines except in production. Rack Middleware and Rails Engine.
 * "Slogger::Rack::RequestLogger":https://github.com/leandrosilva/slogger if you want to log on Syslog.
 * "Rack::Batik::SVG":https://github.com/crapooze/jruby-rack-batik transcodes SVG pictures to JPEG
+* "Rack::Referrals":https://github.com/deviantech/rack-referrals extracts referring search engine info
 
 see also "Coderack Middlewares":http://coderack.org/middlewares
