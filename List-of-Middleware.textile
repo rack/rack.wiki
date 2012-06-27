@@ -27,5 +27,6 @@ Numerous [[Middleware]] components exist in the Rack library itself, as well as 
 * "Rack::Batik::SVG":https://github.com/crapooze/jruby-rack-batik transcodes SVG pictures to JPEG
 * "Rack::Referrals":https://github.com/deviantech/rack-referrals extracts referring search engine info
 * "Refraction":https://github.com/pivotal/refraction works like mod_rewrite -- you specify redirects or rewrites based on host, path, etc.
+* "Muster":https://github.com/claco/muster parses some or all of the query string in varying formats into hashes. Helps adding human friendly (not rack/rails nested) query string options to APIs and such.
 
 see also "Coderack Middlewares":http://coderack.org/middlewares
