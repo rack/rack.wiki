@@ -28,5 +28,6 @@ Numerous [[Middleware]] components exist in the Rack library itself, as well as 
 * "Rack::Referrals":https://github.com/deviantech/rack-referrals extracts referring search engine info
 * "Muster":https://github.com/claco/muster parses some or all of the query string in varying formats into hashes. Helps adding human friendly (not rack/rails nested) query string options to APIs and such.
 * "Moneta":https://github.com/minad/moneta adds Rack::MonetaStore (places key/value store in env, support for per-request caching), Rack::MonetaCookies (allow Moneta to be used to store cookies) and Rack::MonetaRest (expose a key/value store via HTTP/REST)
+* "RouteDowncaser":https://github.com/carstengehling/route_downcaser makes all routing in Rails case-insensitive.
 
 see also "Coderack Middlewares":http://coderack.org/middlewares
