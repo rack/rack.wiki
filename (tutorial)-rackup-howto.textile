@@ -6,7 +6,7 @@ h2. Config File Syntax
 
 The config file is @config.ru@ if none is specified.
 
-Handling of config files depends on whether it's @.ru@, or something else. Its important to define the application that @rackup@ will run correctly, failure to do so will result in mysterious runtime errors!
+Handling of config files depends on whether it's @.ru@, or something else. It's important to define the application that @rackup@ will run correctly; failure to do so will result in mysterious runtime errors!
 
 * @.ru@:
 
