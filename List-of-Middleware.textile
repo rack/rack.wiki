@@ -19,7 +19,7 @@ Numerous [[Middleware]] components exist in the Rack library itself, as well as 
 * "Warden":http://github.com/hassox/warden General Rack Authentication Framework
 * "Rack::StaticFallback":http://github.com/dolzenko/rack-static_fallback bounces or redirects requests to missing static files.
 * "Rack::Throttle":http://github.com/datagraph/rack-throttle provides logic for rate-limiting incoming HTTP requests to Rack applications.
-* "Rack::LinkedData":http://github.com/datagraph/rack-linkeddata
+* "Rack::LinkedData":https://github.com/ruby-rdf/rack-linkeddata implements Linked Data content negotiation.
 * "SimpleRouter":http://github.com/mynyml/simple_router
 * "Rackamole":http://www.rackamole.com/ Observe your web applications in the wild!
 * "Cylon":https://github.com/dmathieu/cylon Disallows application indexation by search engines except in production. Rack Middleware and Rails Engine.
