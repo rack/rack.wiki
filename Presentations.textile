@@ -8,3 +8,5 @@ Please add your presentations/slides/videos about Rack here.
 * "In a World of Middleware, Who Needs Monolithic Applications?":http://confreaks.net/videos/49-mwrc2009-in-a-world-of-middleware-who-needs-monolithic-applications, by Jon Crosby at MountainWest RubyConf 2009.
 * "Was ist Rack?":http://chneukirchen.org/talks/#wasistrack, German talk by Christian Neukirchen at Munich on Rails (April 2009).
 * "Off The Rails":https://github.com/alexch/Off-The-Rails Talk and notes with sample code by Alex Chaffee (December 2010).
+* "Rack: HTTP 200 OK Nick Quaranto (January 2012)":https://speakerdeck.com/qrush/rack-http-200-ok
+* "Using and scaling Rack and Rack-based middleware by alony (October 2012)":https://speakerdeck.com/alony/rack
