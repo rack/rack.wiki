@@ -6,3 +6,4 @@
 * "Creating Static Sites in Ruby with Rack | Heroku Dev Center":https://devcenter.heroku.com/articles/static-sites-ruby
 * "Build your own web framework with Rack and Ruby - Part 1":http://isotope11.com/blog/build-your-own-web-framework-with-rack-and-ruby-part-1
 * "A Quick Introduction to Rack":http://rubylearning.com/blog/a-quick-introduction-to-rack/
+* "Concisely about Rack applications":http://zaiste.net/2012/08/concisely_about_rack_applications/
