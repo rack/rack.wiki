@@ -31,5 +31,4 @@ Numerous [[Middleware]] components exist in the Rack library itself, as well as 
 * "RouteDowncaser":https://github.com/carstengehling/route_downcaser makes all routing in Rails case-insensitive.
 * "Rack::CanIUse":http://github.com/louismullie/rack-caniuse checks if user agents support the HTML/CSS technologies used by your website using the CanIUse database.
 * "Rack::Attack":https://github.com/kickstarter/rack-attack A DSL for blocking & throttling abusive clients
-see also "Coderack Middlewares":https://github.com/LunarLogic/coderack
 * "ChromeLogger":https://github.com/cookrn/chrome_logger A Ruby library that implements the "Chrome Logger":http://craig.is/writing/chrome-logger spec as Rack middleware
