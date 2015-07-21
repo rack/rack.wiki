@@ -36,7 +36,7 @@ Would run with Ruby warnings enabled, and request port 8765 (which will be ignor
 
 The config file is required. It must assign the app to a global constant so @rackup@ can find it.
 
-The name of the constant should be config file's base name, stripped of a trailing @.rb@ (if present), and captitalized. The following config files all look for @Config@: @~/bin/config@, @config.rb@, @/usr/bin/config@, @example/config.rb@.
+The name of the constant should be config file's base name, stripped of a trailing @.rb@ (if present), and capitalized. The following config files all look for @Config@: @~/bin/config@, @config.rb@, @/usr/bin/config@, @example/config.rb@.
 
 This will work if the file name is @octet.rb@:
 
