@@ -35,3 +35,4 @@ Numerous [[Middleware]] components exist in the Rack library itself, as well as 
 * "Rack::RackTorBlock":https://github.com/Gild/rack-tor-block Block access to a rack application from any client accessing from the Tor network
 * "Rack::Turnout":https://github.com/biola/turnout/ Easily put your Rack apps into maintenance mode
 * "Rack::CAS":https://github.com/biola/rack-cas Simple CAS client authentication
+* "Rack::AcornCache":https://github.com/acorncache/acorn-cache Configurable HTTP proxy caching solution
