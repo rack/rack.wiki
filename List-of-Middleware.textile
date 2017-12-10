@@ -36,3 +36,4 @@ Numerous [[Middleware]] components exist in the Rack library itself, as well as 
 * "Rack::Turnout":https://github.com/biola/turnout/ Easily put your Rack apps into maintenance mode
 * "Rack::CAS":https://github.com/biola/rack-cas Simple CAS client authentication
 * "Rack::AcornCache":https://github.com/acorncache/acorn-cache Configurable HTTP proxy caching solution
+* "Rack::Fraction":https://github.com/smileart/rack-fraction Middleware which lets you to execute arbitrary code just for a certain fraction of requests
