@@ -2,8 +2,9 @@
 * [[<tt>rackup</tt> How-To|(Tutorial) Rackup HowTo]]
 * "Exploring Rack | Nettuts+":http://net.tutsplus.com/tutorials/exploring-rack/
 * "Creating Static Sites in Ruby with Rack | Heroku Dev Center":https://devcenter.heroku.com/articles/static-sites-ruby
-* "Build your own web framework with Rack and Ruby - Part 1":http://isotope11.com/blog/build-your-own-web-framework-with-rack-and-ruby-part-1
-* "Build your own web framework with Rack and Ruby - Part 2":http://isotope11.com/blog/build-your-own-web-framework-with-rack-and-ruby-part-2
+* _Build your own web framework with Rack and Ruby_:
+** "Part 1(Build your own web framework with Rack and Ruby - Part 1)":http://isotope11.com/blog/build-your-own-web-framework-with-rack-and-ruby-part-1
+** "Part 2(Build your own web framework with Rack and Ruby - Part 2)":http://isotope11.com/blog/build-your-own-web-framework-with-rack-and-ruby-part-2
 * "A Quick Introduction to Rack":http://rubylearning.com/blog/2013/04/02/whats-rack/
 * "Concisely about Rack applications":http://zaiste.net/2012/08/concisely_about_rack_applications/
 * "Understanding Rack Middleware":http://codenoble.com/blog/understanding-rack-middleware/
