@@ -57,8 +57,9 @@ The specified server (from @Handler.get@) is used, or the first of these to matc
 
 * @PHP_FCGI_CHILDREN@ is in the process environment, use FastCGI
 * @REQUEST_METHOD@ is in the process environment, use CGI
-* Mongrel is installed, use it
-* Otherwise, use Webrick
+* If [Puma](http://puma.io/) is installed, use that
+* If [Thin](http://code.macournoyer.com/thin/) is installed, use that
+* Otherwise, use [WEBRick](http://ruby-doc.org/stdlib-2.5.0/libdoc/webrick/rdoc/WEBrick.html)
 
 h2. Automatic Middleware
 
