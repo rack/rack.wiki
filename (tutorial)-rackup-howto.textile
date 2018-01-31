@@ -12,13 +12,13 @@ Handling of config files depends on whether it's @.ru@, or something else. It's 
 
 The config file is treated as if it is the body of
 
-<pre><code>
+```ruby
 app = Rack::Builder.new { ... config ... }.to_app
-</code></pre>
+```
 
 Also, the first line starting with @#\@ is treated as if it was options, allowing @rackup@ arguments to be specified in the config file. For example:
 
-<pre><code>
+```ruby
 #\ -w -p 8765
 use Rack::Reloader, 0
 use Rack::ContentLength
@@ -28,7 +28,7 @@ app = proc do |env|
 end
 
 run app
-</code></pre>
+```
 
 Would run with Ruby warnings enabled, and request port 8765 (which will be ignored unless the server supports the @:Port@ option).
 
@@ -40,7 +40,7 @@ The name of the constant should be config file's base name, stripped of a traili
 
 This will work if the file name is @octet.rb@:
 
-<pre><code>
+```ruby
 Octet = Rack::Builder.new do
   use Rack::Reloader, 0
   use Rack::ContentLength
@@ -49,7 +49,7 @@ Octet = Rack::Builder.new do
   end
   run app
 end.to_app
-</code></pre>
+```
 
 h2. Auto-Selection of a Server
 
