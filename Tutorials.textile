@@ -1,4 +1,4 @@
-* "Minifying JavaScript":http://lucianopanaro.com/2008/10/15/creating-a-rack-middleware-for-minifying-your-javascript-files.html
+* Creating a Rack middleware for "Minifying JavaScript":http://lucianopanaro.com/2008/10/15/creating-a-rack-middleware-for-minifying-your-javascript-files.html
 * [[@rackup@ How-To|(Tutorial) Rackup HowTo]]
 * "Exploring Rack | Nettuts+":http://net.tutsplus.com/tutorials/exploring-rack/
 * "Creating Static Sites in Ruby with Rack | Heroku Dev Center":https://devcenter.heroku.com/articles/static-sites-ruby
