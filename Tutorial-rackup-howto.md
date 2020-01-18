@@ -1,1 +1,1 @@
-Please see [(tutorial)-rackup-howto](./(tutorial\)-rackup-howto) and more tutorials on [Tutorials](./Tutorials)
+Please see [[(tutorial)-rackup-howto]] and more tutorials on [[Tutorials]].
