@@ -75,6 +75,7 @@ to match is selected:
   - `REQUEST_METHOD` is in the process environment, use CGI
   - If [Puma](http://puma.io) is installed, use that
   - If [Thin](http://code.macournoyer.com/thin/) is installed, use that
+  - If [falcon](https://github.com/socketry/falcon) is installed, use that
   - Otherwise, use
     [WEBRick](http://ruby-doc.org/stdlib-2.5.0/libdoc/webrick/rdoc/WEBrick.html)
 
