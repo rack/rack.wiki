@@ -45,7 +45,9 @@ For external classes, like, say `String` or `Hash`, use `+String+` and `+Hash+` 
 # The +argument+ should be either a +String+ or +Hash+.
 ```
 
-## Submit Pull Request
+Look at examples of existing documentation for best practice (or not!!).
+
+## Step 3: Submit Pull Request
 
 Submit the pull request directly from the editor. Format the title like this:
 
