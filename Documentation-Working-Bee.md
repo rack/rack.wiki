@@ -8,7 +8,7 @@ Start in this directory: https://github.com/rack/rack/tree/main/lib/rack
 
 Choose a file at random and look for a method without documentation that you think you can figure out.
 
-Double check there isn't a PR already for this method.
+[Double check there isn't a PR already for this method](https://github.com/rack/rack/pulls?q=is%3Apr+is%3Aopen+label%3ADocumentation). PRs should follow `Documentation for MyClass#my_method` and have the `Documentation` label.
 
 Press the "." button on your keyboard to open the GH editor.
 
