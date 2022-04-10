@@ -29,7 +29,7 @@ Explain what the method does, how it relates to other methods. Method names will
 # This method calls other_method
 ```
 
-It will automatically link.
+It will automatically link `other_method`. Don't add `+` characters or any other formatting around it or it might break auto-linking.
 
 For classes/modules internal to the documentation, just write:
 
@@ -37,7 +37,7 @@ For classes/modules internal to the documentation, just write:
 # See MyClass for more details.
 ```
 
-It will automatically link.
+It will automatically link `MyClass`.
 
 For external classes, like, say `String` or `Hash`, use `+String+` and `+Hash+` for monospace font. Same for variables/argument names, e.g.
 
