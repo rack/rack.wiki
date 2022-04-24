@@ -5,6 +5,6 @@
 * _Build your own web framework with Rack and Ruby_[BrokenLink]:
 ** "Part 1(Build your own web framework with Rack and Ruby - Part 1)":http://isotope11.com/blog/build-your-own-web-framework-with-rack-and-ruby-part-1
 ** "Part 2(Build your own web framework with Rack and Ruby - Part 2)":http://isotope11.com/blog/build-your-own-web-framework-with-rack-and-ruby-part-2
-* "A Quick Introduction to Rack":http://rubylearning.com/blog/2013/04/02/whats-rack/
+* "A Quick Introduction to Rack":https://web.archive.org/web/20200225220612/http://rubylearning.com/blog/2013/04/02/whats-rack/
 * "Concisely about Rack applications[BrokenLink]":https://zaiste.net/concisely_about_rack_applications/
 * "Understanding Rack Middleware":http://codenoble.com/blog/understanding-rack-middleware/
